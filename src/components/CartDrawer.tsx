@@ -226,7 +226,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                             <div className="flex flex-wrap items-center gap-1.5 mt-1 text-[11px] text-[#171928]/65">
                               <span className="font-semibold text-[#1C2056]">
                                 {item.product.colorMode === 'kit'
-                                  ? 'Cartela 40 cores + 3 cones'
+                                  ? 'Cartela 40 cores + 3 bobinas'
                                   : `${item.color.name} (${item.color.code})`}
                               </span>
                               <span>·</span>

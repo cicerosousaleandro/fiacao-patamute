@@ -63,15 +63,15 @@ export interface Product {
 export const PACKAGING_TIERS: PackagingTier[] = [
   {
     id: 'cone-1kg',
-    label: 'Cone Avulso (1 kg)',
-    shortLabel: 'Cone 1 kg',
-    kgPerUnit: 1,
+    label: 'Bobina Avulsa (~2,5 kg)',
+    shortLabel: 'Bobina Avulsa',
+    kgPerUnit: 2.5,
     discountPct: 0,
   },
   {
     id: 'caixa-20kg',
-    label: 'Caixa Fechada (20 kg)',
-    shortLabel: 'Caixa 20 kg',
+    label: 'Pacote Fechado (20 kg)',
+    shortLabel: 'Pacote 20 kg',
     kgPerUnit: 20,
     discountPct: 6,
     tag: '-6%',
@@ -185,7 +185,7 @@ export const PRODUCTS: Product[] = [
       acabamento: 'Tinto na fibra (40 cores firmes)',
       retorcao: 'Torção industrial controlada (Open-End)',
       rendimento: 'Alto desempenho sem paradas no tear',
-      expedicao: 'Cones, caixas 20 kg, fardos ou paletes',
+      expedicao: 'Bobinas industriais, pacotes, fardos ou paletes',
     },
   },
   {
@@ -270,8 +270,8 @@ export const PRODUCTS: Product[] = [
       composicao: 'Fio desfibrado de algodão selecionado',
       acabamento: 'Cru Natural ou Alvejado',
       retorcao: 'Open-End de alta regularidade',
-      rendimento: 'Uniformidade constante em todo o cone',
-      expedicao: 'Cones 1 kg, caixas 20 kg ou cargas B2B',
+      rendimento: 'Uniformidade constante em toda a bobina',
+      expedicao: 'Bobinas, pacotes 20 kg ou cargas B2B',
     },
   },
   {
@@ -306,7 +306,7 @@ export const PRODUCTS: Product[] = [
   {
     id: 'kit-amostra-cartela',
     sku: 'PAT-KIT-040',
-    name: 'Kit Homologação: Cartela Física + 3 Cones Teste',
+    name: 'Kit Homologação: Cartela Física + 3 Bobinas Teste',
     subtitle: 'Teste a qualidade Patamuté nas suas máquinas antes de fechar o lote',
     yarnTitle: 'Kit Completo',
     segment: 'Amostras',
@@ -318,7 +318,7 @@ export const PRODUCTS: Product[] = [
     colorMode: 'kit',
     defaultColorId: 'azul-royal',
     description:
-      'Pensado para novos compradores, tecelagens e fábricas de barbantes avaliarem pessoalmente nossa regularidade e fidelidade de cor. Inclui cartela física com fios reais das 40 cores + 3 cones teste (4/1, 8/1 e 8/2). Valor abatido no 1º pedido atacado.',
+      'Pensado para novos compradores, tecelagens e fábricas de barbantes avaliarem pessoalmente nossa regularidade e fidelidade de cor. Inclui cartela física com fios reais das 40 cores + 3 bobinas teste (4/1, 8/1 e 8/2). Valor abatido no 1º pedido atacado.',
     applications: [
       'Aprovação técnica em teares e malharias',
       'Escolha precisa das 40 cores com a equipe',
@@ -330,7 +330,7 @@ export const PRODUCTS: Product[] = [
       composicao: 'Amostras reais da linha de produção atual',
       acabamento: 'Cartela física completa com 40 cores',
       retorcao: 'Padrão idêntico ao lote industrial',
-      rendimento: '3 cones de 1 kg + catálogo impresso',
+      rendimento: '3 bobinas teste + catálogo impresso',
       expedicao: 'Envio expresso via Cajazeiras - PB',
     },
   },

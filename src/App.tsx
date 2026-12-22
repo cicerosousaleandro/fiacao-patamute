@@ -8,14 +8,13 @@ import {
 } from './data/patamuteData';
 import { CartItem, getItemSubtotal } from './types/cart';
 import { Navbar } from './components/Navbar';
-import { Hero } from './components/Hero';
+import { FactoryHeroSection } from './components/FactoryHeroSection';
 import { CatalogSection } from './components/CatalogSection';
 import { ColorChartSection } from './components/ColorChartSection';
-import { SegmentsAndFactorySection } from './components/SegmentsAndFactorySection';
+import { SegmentsSection } from './components/SegmentsSection';
 import { ContactFooter } from './components/ContactFooter';
 import { ProductModal } from './components/ProductModal';
 import { CartDrawer } from './components/CartDrawer';
-import { BeforeAfterModal } from './components/BeforeAfterModal';
 
 const CART_STORAGE_KEY = 'patamute_cart_v1';
 
@@ -35,7 +34,6 @@ export default function App() {
     colorId?: string;
   } | null>(null);
   const [cartOpen, setCartOpen] = useState(false);
-  const [comparisonOpen, setComparisonOpen] = useState(false);
   const [highlightedColorId, setHighlightedColorId] = useState('azul-royal');
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
@@ -93,12 +91,6 @@ export default function App() {
     setCartItems((prev) => prev.filter((item) => item.key !== key));
   };
 
-  const handleSelectColorJump = (colorId: string) => {
-    setHighlightedColorId(colorId);
-    const el = document.getElementById('cartela');
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
-  };
-
   const totalCount = cartItems.reduce((sum, item) => sum + item.quantity, 0);
   const totalSubtotal = cartItems.reduce((sum, item) => sum + getItemSubtotal(item), 0);
 
@@ -108,12 +100,13 @@ export default function App() {
         cartCount={totalCount}
         cartSubtotal={totalSubtotal}
         onOpenCart={() => setCartOpen(true)}
-        onOpenComparison={() => setComparisonOpen(true)}
       />
 
       <main className="flex-1">
-        <Hero onSelectColorJump={handleSelectColorJump} />
+        {/* 1. A Indústria — Abertura Oficial Cajazeiras - PB */}
+        <FactoryHeroSection />
 
+        {/* 2. Catálogo Comercial de Bobinas */}
         <CatalogSection
           onOpenProduct={(product, colorId) =>
             setActiveProductModal({ product, colorId })
@@ -121,6 +114,7 @@ export default function App() {
           onQuickAdd={handleQuickAdd}
         />
 
+        {/* 3. Cartela Oficial de 40 Cores na Bobina Real */}
         <ColorChartSection
           highlightedColorId={highlightedColorId}
           onSelectColor={setHighlightedColorId}
@@ -129,10 +123,12 @@ export default function App() {
           }
         />
 
-        <SegmentsAndFactorySection
+        {/* 4. Especialidades por Segmento */}
+        <SegmentsSection
           onOpenProduct={(product) => setActiveProductModal({ product })}
         />
 
+        {/* 5. Contato & Localização Cajazeiras - PB */}
         <ContactFooter />
       </main>
 
@@ -152,12 +148,6 @@ export default function App() {
         onUpdateQty={handleUpdateQty}
         onRemoveItem={handleRemoveItem}
         onClearCart={() => setCartItems([])}
-      />
-
-      {/* Sales Pitch: Before vs After 2018 Comparison Modal */}
-      <BeforeAfterModal
-        open={comparisonOpen}
-        onClose={() => setComparisonOpen(false)}
       />
 
       {/* Live Toast Feedback */}

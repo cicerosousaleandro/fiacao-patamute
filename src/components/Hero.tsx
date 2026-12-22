@@ -20,7 +20,7 @@ const HERO_SLIDES = [
     label: 'Estoque Real',
     image: './images/real-estoque-bobinas.jpg',
     alt: 'Estoque real de bobinas de fios embalados da Fiação Patamuté em Cajazeiras, Paraíba',
-    caption: 'Pronta entrega em Cajazeiras-PB · Cones padronizados e embalados',
+    caption: 'Pronta entrega em Cajazeiras-PB · Bobinas padronizadas e embaladas',
   },
   {
     id: 'fachada',

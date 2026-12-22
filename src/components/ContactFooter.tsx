@@ -218,7 +218,7 @@ export const ContactFooter: React.FC = () => {
                           className="w-full px-4 py-3 rounded-xl bg-[#FAF8F4] border border-[#1C2056]/12 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#1C2056]/20 focus:border-[#1C2056]"
                         >
                           <option>Orçamento de Fios (Atacado / Indústria)</option>
-                          <option>Compra de Cones / Pequenos Lotes</option>
+                          <option>Compra de Bobinas / Pequenos Lotes</option>
                           <option>Solicitar Kit Cartela Física</option>
                           <option>Fornecimento de Matéria-Prima</option>
                         </select>
@@ -285,10 +285,10 @@ export const ContactFooter: React.FC = () => {
               </h4>
               <ul className="space-y-2 text-xs">
                 {[
+                  ['A Indústria (Cajazeiras)', '#industria'],
                   ['Catálogo de Vendas', '#catalogo'],
                   ['Cartela de 40 Cores', '#cartela'],
                   ['Segmentos Atendidos', '#segmentos'],
-                  ['Parque Industrial Cajazeiras', '#industria'],
                   ['Fale Conosco', '#contato'],
                 ].map(([label, href]) => (
                   <li key={href}>
@@ -322,7 +322,7 @@ export const ContactFooter: React.FC = () => {
               © {new Date().getFullYear()} Fiação Patamuté — Cajazeiras, Paraíba. Todos os direitos
               reservados.
             </span>
-            <span>Proposta de Nova Plataforma Digital & Catálogo de Vendas</span>
+            <span>Fiação Patamuté · Produzindo Qualidade desde 1994</span>
           </div>
         </div>
       </footer>

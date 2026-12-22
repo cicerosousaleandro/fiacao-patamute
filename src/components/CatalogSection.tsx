@@ -103,8 +103,8 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
             </h2>
             <p className="text-[#171928]/68 mt-2.5 text-base">
               Alterne entre <strong>Atacado B2B (fardos e lotes industriais)</strong> ou{' '}
-              <strong>Cones Avulsos</strong> para testes e ateliês. Valores ilustrativos editáveis
-              pela tabela da fábrica.
+              <strong>Bobinas Avulsas</strong> para testes e pequenos lotes. Valores ilustrativos
+              editáveis pela tabela da fábrica.
             </p>
           </div>
 
@@ -132,7 +132,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               }`}
             >
               <Sparkles className="w-4 h-4 text-[#F6C84C]" />
-              Cones Avulsos (1 kg)
+              Bobinas Avulsas
             </button>
           </div>
         </div>
@@ -356,7 +356,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
                             ? 'Kit completo'
                             : pricingMode === 'atacado'
                               ? 'Atacado · 50 kg'
-                              : 'Cone · 1 kg'}
+                              : 'Bobina avulsa'}
                         </div>
                         <div className="flex items-baseline gap-1 mt-0.5">
                           <span className="font-mono text-2xl font-extrabold text-[#1C2056]">
